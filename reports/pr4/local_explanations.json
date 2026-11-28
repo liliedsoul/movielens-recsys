@@ -1,0 +1,118 @@
+{
+  "true_positive": {
+    "userId": 483,
+    "movieId": 912,
+    "rating": 4.0,
+    "true_class": 1,
+    "predicted_class": 1,
+    "probability": 0.8766929688823996,
+    "contributions": [
+      {
+        "feature": "year",
+        "original_value": -3.6089556624941435,
+        "reference_value": 0.6699731004461886,
+        "probability_change": 0.2849645883600269
+      },
+      {
+        "feature": "movie_bayes_mean",
+        "original_value": 2.0499076805234067,
+        "reference_value": -0.24391575645704763,
+        "probability_change": 0.22211768697040624
+      },
+      {
+        "feature": "movie_age",
+        "original_value": 3.998561889977657,
+        "reference_value": -0.18335526957455262,
+        "probability_change": -0.07770036235627142
+      },
+      {
+        "feature": "user_bias",
+        "original_value": 0.3157895187870014,
+        "reference_value": -0.13003614730812416,
+        "probability_change": 0.037154757978216435
+      },
+      {
+        "feature": "user_genre_affinity",
+        "original_value": 0.7992761495073548,
+        "reference_value": -0.1364900613499941,
+        "probability_change": 0.032512878364983955
+      },
+      {
+        "feature": "user_n_log",
+        "original_value": 0.33202764916148975,
+        "reference_value": -3.0286276482998233,
+        "probability_change": -0.03161324975863544
+      },
+      {
+        "feature": "n_genres",
+        "original_value": -0.543578789359121,
+        "reference_value": 0.32868476759935195,
+        "probability_change": -0.006007172705816299
+      },
+      {
+        "feature": "movie_pop_log",
+        "original_value": 1.414998345820328,
+        "reference_value": 0.49188813258921343,
+        "probability_change": 0.0043152178952721165
+      }
+    ]
+  },
+  "false_negative": {
+    "userId": 274,
+    "movieId": 33615,
+    "rating": 4.0,
+    "true_class": 1,
+    "predicted_class": 0,
+    "probability": 0.06282258883941402,
+    "contributions": [
+      {
+        "feature": "user_bias",
+        "original_value": -1.8445005664748761,
+        "reference_value": -0.13003614730812416,
+        "probability_change": -0.11617133070989244
+      },
+      {
+        "feature": "movie_bayes_mean",
+        "original_value": -1.4794636223752577,
+        "reference_value": -0.24391575645704763,
+        "probability_change": -0.05739935532011005
+      },
+      {
+        "feature": "user_n_log",
+        "original_value": 1.4082785633345214,
+        "reference_value": -3.0286276482998233,
+        "probability_change": -0.0312664002121332
+      },
+      {
+        "feature": "user_genre_affinity",
+        "original_value": -1.0486441476301496,
+        "reference_value": -0.1364900613499941,
+        "probability_change": -0.01752733467861395
+      },
+      {
+        "feature": "year",
+        "original_value": 1.1203866544399077,
+        "reference_value": 0.6699731004461886,
+        "probability_change": -0.010607812666821148
+      },
+      {
+        "feature": "movie_age",
+        "original_value": -0.6235570758432062,
+        "reference_value": -0.18335526957455262,
+        "probability_change": 0.006367256334176077
+      },
+      {
+        "feature": "n_genres",
+        "original_value": 1.2009483245578247,
+        "reference_value": 0.32868476759935195,
+        "probability_change": 0.003260732297186354
+      },
+      {
+        "feature": "movie_pop_log",
+        "original_value": -0.628506739857768,
+        "reference_value": 0.49188813258921343,
+        "probability_change": -0.0028699350423355974
+      }
+    ]
+  }
+}

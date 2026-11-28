@@ -1,0 +1,17 @@
+[
+  {
+    "feature": "movieId",
+    "importance_mean": 0.18352919845676302,
+    "importance_std": 0.004374006014524512
+  },
+  {
+    "feature": "userId",
+    "importance_mean": 0.018140377204590198,
+    "importance_std": 0.0023056071380539063
+  },
+  {
+    "feature": "timestamp",
+    "importance_mean": -0.0001411272554577292,
+    "importance_std": 7.486738648261028e-05
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "batch_01.csv": {
+    "ok": true,
+    "rows": 10084,
+    "checks": {
+      "Q1_required_columns": {
+        "violations": 0,
+        "blocking": true,
+        "details": []
+      },
+      "Q2_no_missing_values": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q3_valid_rating": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q4_duplicate_user_movie": {
+        "violations": 0,
+        "blocking": false
+      },
+      "Q5_movie_in_catalog": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q6_valid_timestamp": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q7_valid_identifiers": {
+        "violations": 0,
+        "blocking": true
+      }
+    }
+  },
+  "batch_02.csv": {
+    "ok": true,
+    "rows": 10083,
+    "checks": {
+      "Q1_required_columns": {
+        "violations": 0,
+        "blocking": true,
+        "details": []
+      },
+      "Q2_no_missing_values": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q3_valid_rating": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q4_duplicate_user_movie": {
+        "violations": 0,
+        "blocking": false
+      },
+      "Q5_movie_in_catalog": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q6_valid_timestamp": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q7_valid_identifiers": {
+        "violations": 0,
+        "blocking": true
+      }
+    }
+  },
+  "batch_03.csv": {
+    "ok": true,
+    "rows": 10084,
+    "checks": {
+      "Q1_required_columns": {
+        "violations": 0,
+        "blocking": true,
+        "details": []
+      },
+      "Q2_no_missing_values": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q3_valid_rating": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q4_duplicate_user_movie": {
+        "violations": 0,
+        "blocking": false
+      },
+      "Q5_movie_in_catalog": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q6_valid_timestamp": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q7_valid_identifiers": {
+        "violations": 0,
+        "blocking": true
+      }
+    }
+  },
+  "batch_04.csv": {
+    "ok": true,
+    "rows": 10084,
+    "checks": {
+      "Q1_required_columns": {
+        "violations": 0,
+        "blocking": true,
+        "details": []
+      },
+      "Q2_no_missing_values": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q3_valid_rating": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q4_duplicate_user_movie": {
+        "violations": 0,
+        "blocking": false
+      },
+      "Q5_movie_in_catalog": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q6_valid_timestamp": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q7_valid_identifiers": {
+        "violations": 0,
+        "blocking": true
+      }
+    }
+  },
+  "corrupted_batch.csv": {
+    "ok": false,
+    "rows": 100,
+    "checks": {
+      "Q1_required_columns": {
+        "violations": 0,
+        "blocking": true,
+        "details": []
+      },
+      "Q2_no_missing_values": {
+        "violations": 1,
+        "blocking": true
+      },
+      "Q3_valid_rating": {
+        "violations": 1,
+        "blocking": true
+      },
+      "Q4_duplicate_user_movie": {
+        "violations": 1,
+        "blocking": false
+      },
+      "Q5_movie_in_catalog": {
+        "violations": 1,
+        "blocking": true
+      },
+      "Q6_valid_timestamp": {
+        "violations": 1,
+        "blocking": true
+      },
+      "Q7_valid_identifiers": {
+        "violations": 2,
+        "blocking": true
+      }
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "title": "Паспорт рекомендательной модели MovieLens",
+  "model_file": "models/model_v1.joblib",
+  "metadata": {
+    "version": "v1",
+    "trained": "2026-11-13 11:10",
+    "task": "P(rating >= 4.0) для пары пользователь–фильм; ранжирование top-10",
+    "algorithm": "LogisticRegression(C=0.1, class_weight=None)",
+    "selection_rule": "максимальный средний ROC-AUC; при разнице < 0,005 — более простая и быстрая модель",
+    "data": {
+      "file": "data/base/base_60.csv",
+      "sha256": "acb9a5303ae8fc2936be9e04fbd821c34b5eea96a08d3d5e992e26c754a2db8f",
+      "train_rows": 48400,
+      "train_period": [
+        "1996-03-29 18:36:55",
+        "2007-05-11 05:42:48"
+      ],
+      "split": "первые 80 % исходной части по времени"
+    },
+    "cv": {
+      "scheme": "TimeSeriesSplit(n_splits=5)",
+      "roc_auc_mean": 0.6851,
+      "roc_auc_std": 0.0302,
+      "pr_auc_mean": 0.6681
+    },
+    "features": [
+      "year",
+      "n_genres",
+      "movie_age",
+      "movie_pop_log",
+      "movie_bayes_mean",
+      "user_n_log",
+      "user_bias",
+      "user_genre_affinity",
+      "g_Action",
+      "g_Adventure",
+      "g_Animation",
+      "g_Children",
+      "g_Comedy",
+      "g_Crime",
+      "g_Documentary",
+      "g_Drama",
+      "g_Fantasy",
+      "g_Film-Noir",
+      "g_Horror",
+      "g_IMAX",
+      "g_Musical",
+      "g_Mystery",
+      "g_Romance",
+      "g_Sci-Fi",
+      "g_Thriller",
+      "g_War",
+      "g_Western",
+      "user_activity_group_new",
+      "user_activity_group_low",
+      "user_activity_group_active",
+      "user_activity_group_heavy"
+    ],
+    "seed": 42,
+    "git_commit": "b2f73f5",
+    "environment": {
+      "python": "3.11.16",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.6",
+      "numpy": "2.4.6"
+    },
+    "usage": "joblib.load(...).predict_proba(df[['userId','movieId','timestamp']])[:, 1] после src.features.pipeline.clean"
+  },
+  "purpose": "Прогнозирование вероятности положительной оценки фильма пользователем",
+  "target": "rating >= 4.0",
+  "data": {
+    "dataset": "MovieLens",
+    "base_file": "data/base/base_60.csv",
+    "test_size": 12101,
+    "incoming_batches": [
+      "batch_01",
+      "batch_02",
+      "batch_03",
+      "batch_04"
+    ]
+  },
+  "evaluation": {
+    "roc_auc": 0.6987897255125133,
+    "roc_auc_ci95": [
+      0.689715885890065,
+      0.7079361824313894
+    ],
+    "pr_auc": 0.6083280250712059,
+    "pr_auc_ci95": [
+      0.593246297113269,
+      0.6236824204449489
+    ],
+    "selected_threshold": 0.3,
+    "precision": 0.49703811333407844,
+    "recall": 0.8705951448707909,
+    "f1": 0.6327997154037709,
+    "accuracy": 0.5735063217915874
+  },
+  "feature_importance": [
+    {
+      "feature": "movieId",
+      "importance_mean": 0.18352919845676302,
+      "importance_std": 0.004374006014524512
+    },
+    {
+      "feature": "userId",
+      "importance_mean": 0.018140377204590198,
+      "importance_std": 0.0023056071380539063
+    },
+    {
+      "feature": "timestamp",
+      "importance_mean": -0.0001411272554577292,
+      "importance_std": 7.486738648261028e-05
+    }
+  ],
+  "cold_start_results": {
+    "new_users": {
+      "n": 9465,
+      "positive_rate": 0.45113576333861594,
+      "accuracy": 0.6441627047015319,
+      "precision": 0.6200745473908413,
+      "recall": 0.5454332552693208,
+      "f1": 0.5803638175928233,
+      "roc_auc": 0.6910181380493314,
+      "pr_auc": 0.6256510256442521
+    },
+    "known_users": {
+      "n": 2636,
+      "positive_rate": 0.3179059180576631,
+      "accuracy": 0.7014415781487102,
+      "precision": 0.5652173913043478,
+      "recall": 0.2637231503579952,
+      "f1": 0.3596419853539463,
+      "roc_auc": 0.6847876585227287,
+      "pr_auc": 0.4946438818739294
+    }
+  },
+  "movie_popularity_results": {
+    "unseen_movies": {
+      "n": 1845,
+      "positive_rate": 0.4195121951219512,
+      "accuracy": 0.5934959349593496,
+      "precision": 0.6132075471698113,
+      "recall": 0.08397932816537468,
+      "f1": 0.14772727272727273,
+      "roc_auc": 0.6333915995338704,
+      "pr_auc": 0.543919699981349
+    },
+    "rare_movies_1_9": {
+      "n": 2776,
+      "positive_rate": 0.3202449567723343,
+      "accuracy": 0.7132564841498559,
+      "precision": 0.5902912621359223,
+      "recall": 0.34195725534308213,
+      "f1": 0.43304843304843305,
+      "roc_auc": 0.7200113499326097,
+      "pr_auc": 0.5300141555777345
+    },
+    "medium_movies_10_49": {
+      "n": 5070,
+      "positive_rate": 0.43451676528599603,
+      "accuracy": 0.6455621301775148,
+      "precision": 0.6004950495049505,
+      "recall": 0.5506128007262824,
+      "f1": 0.5744731233720104,
+      "roc_auc": 0.690238728587915,
+      "pr_auc": 0.6055579246636107
+    },
+    "popular_movies_50_plus": {
+      "n": 2410,
+      "positive_rate": 0.5153526970954356,
+      "accuracy": 0.6630705394190871,
+      "precision": 0.6427622841965471,
+      "recall": 0.7793880837359098,
+      "f1": 0.7045123726346434,
+      "roc_auc": 0.7084315647541526,
+      "pr_auc": 0.688892887916011
+    }
+  },
+  "batch_results": [
+    {
+      "n": 10084,
+      "positive_rate": 0.5203292344307814,
+      "mean_probability": 0.419843084735738,
+      "roc_auc": 0.6993931064460512,
+      "pr_auc": 0.6922756449952773,
+      "precision": 0.603948588843249,
+      "recall": 0.8686868686868687,
+      "f1": 0.7125214944505237,
+      "accuracy": 0.6352637842126141,
+      "psi_movie_pop_log": 0.07288210555338658,
+      "psi_movie_bayes_mean": 0.07298334069837387,
+      "psi_user_bias": 0.019751169895820223,
+      "batch": "batch_01"
+    },
+    {
+      "n": 10083,
+      "positive_rate": 0.4851730635723495,
+      "mean_probability": 0.41487615293845276,
+      "roc_auc": 0.6681502696739261,
+      "pr_auc": 0.63414285057124,
+      "precision": 0.5400538951494366,
+      "recall": 0.901267375306623,
+      "f1": 0.6753982843137255,
+      "accuracy": 0.5796885847466032,
+      "psi_movie_pop_log": 0.23579614726891604,
+      "psi_movie_bayes_mean": 0.22788196606637387,
+      "psi_user_bias": 0.2751219316779588,
+      "batch": "batch_02"
+    },
+    {
+      "n": 10084,
+      "positive_rate": 0.5154700515668386,
+      "mean_probability": 0.38452071285573386,
+      "roc_auc": 0.6520755960012958,
+      "pr_auc": 0.6508825425721462,
+      "precision": 0.5704206950614058,
+      "recall": 0.8399384378607156,
+      "f1": 0.67942732648615,
+      "accuracy": 0.5914319714399048,
+      "psi_movie_pop_log": 0.3542434204409333,
+      "psi_movie_bayes_mean": 0.30647747563940725,
+      "psi_user_bias": 0.3003102662683696,
+      "batch": "batch_03"
+    },
+    {
+      "n": 10084,
+      "positive_rate": 0.4093613645378818,
+      "mean_probability": 0.38031732067534374,
+      "roc_auc": 0.6136103348001625,
+      "pr_auc": 0.521767514206932,
+      "precision": 0.45362517099863203,
+      "recall": 0.8032945736434108,
+      "f1": 0.5798216471411086,
+      "accuracy": 0.5234034113447045,
+      "psi_movie_pop_log": 0.40746617401286717,
+      "psi_movie_bayes_mean": 0.3345229849890388,
+      "psi_user_bias": 0.37865475266389637,
+      "batch": "batch_04"
+    }
+  ],
+  "monitoring": {
+    "psi_warning": 0.1,
+    "psi_critical": 0.25,
+    "note": "Пороги PSI использованы как ориентиры мониторинга; критерии приемки модели должны быть зафиксированы отдельно."
+  },
+  "limitations": [
+    "Низкая полнота для ранее неизвестных фильмов",
+    "Неравномерное качество для разных пользователей",
+    "Снижение ROC-AUC на последовательных порциях",
+    "Возможный дрейф распределений исторических признаков",
+    "Оценка выполнена по наблюдаемым рейтингам, а не по результатам реальной выдачи рекомендаций"
+  ],
+  "decision": "Использовать с ограничениями; рекомендовать мониторинг и последующую доработку модели"
+}

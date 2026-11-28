@@ -1,0 +1,29 @@
+{
+  "n_test": 12101,
+  "n_bootstrap": 1000,
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.6987897255125133,
+      "pr_auc": 0.6083280250712059,
+      "params": {
+        "C": 0.1
+      }
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.702529887533803,
+      "pr_auc": 0.6106773395745483,
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "max_iter": 300,
+        "min_samples_leaf": 20
+      }
+    }
+  },
+  "roc_auc_difference": -0.0037401620212896836,
+  "difference_ci95": [
+    -0.006384200246770283,
+    -0.0011173679262745958
+  ],
+  "statistically_significant": true
+}
