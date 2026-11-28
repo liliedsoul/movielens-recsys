@@ -1,0 +1,50 @@
+{
+  "n_test": 12101,
+  "classification_threshold": 0.3,
+  "baseline": {
+    "roc_auc": 0.6987897255125133,
+    "f1": 0.6327997154037709
+  },
+  "scenarios": {
+    "plus_1_hour": {
+      "shift_seconds": 3600,
+      "mean_absolute_probability_change": 0.0,
+      "max_absolute_probability_change": 0.0,
+      "changed_predictions_count": 0,
+      "changed_predictions_share": 0.0,
+      "roc_auc": 0.6987897255125133,
+      "f1": 0.6327997154037709,
+      "accuracy": 0.5735063217915874
+    },
+    "minus_1_hour": {
+      "shift_seconds": -3600,
+      "mean_absolute_probability_change": 0.0,
+      "max_absolute_probability_change": 0.0,
+      "changed_predictions_count": 0,
+      "changed_predictions_share": 0.0,
+      "roc_auc": 0.6987897255125133,
+      "f1": 0.6327997154037709,
+      "accuracy": 0.5735063217915874
+    },
+    "plus_1_day": {
+      "shift_seconds": 86400,
+      "mean_absolute_probability_change": 4.1722098575741445e-06,
+      "max_absolute_probability_change": 0.0047347775090716415,
+      "changed_predictions_count": 0,
+      "changed_predictions_share": 0.0,
+      "roc_auc": 0.698784000467634,
+      "f1": 0.6327997154037709,
+      "accuracy": 0.5735063217915874
+    },
+    "minus_1_day": {
+      "shift_seconds": -86400,
+      "mean_absolute_probability_change": 9.48938401748716e-06,
+      "max_absolute_probability_change": 0.004734562613910531,
+      "changed_predictions_count": 0,
+      "changed_predictions_share": 0.0,
+      "roc_auc": 0.6988037931655785,
+      "f1": 0.6327997154037709,
+      "accuracy": 0.5735063217915874
+    }
+  }
+}

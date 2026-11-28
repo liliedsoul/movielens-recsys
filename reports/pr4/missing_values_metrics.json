@@ -1,0 +1,28 @@
+{
+  "n_test": 12101,
+  "n_sample": 100,
+  "missing_values_per_scenario": 1,
+  "scenarios": {
+    "userId": {
+      "status": "success",
+      "n_rows": 100,
+      "all_probabilities_finite": true,
+      "min_probability": 0.09077142844634295,
+      "max_probability": 0.7833357624674582
+    },
+    "movieId": {
+      "status": "success",
+      "n_rows": 100,
+      "all_probabilities_finite": true,
+      "min_probability": 0.09077142844634295,
+      "max_probability": 0.7833357624674582
+    },
+    "timestamp": {
+      "status": "success",
+      "n_rows": 100,
+      "all_probabilities_finite": true,
+      "min_probability": 0.09077142844634295,
+      "max_probability": 0.7833357624674582
+    }
+  }
+}

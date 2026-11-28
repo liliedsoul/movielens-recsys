@@ -1,0 +1,17 @@
+{
+  "n_test": 12101,
+  "unknown_movie_id": 1193609,
+  "original_unseen_movies_count": 1845,
+  "scenario": "all_movie_ids_replaced_with_unknown",
+  "status": "success",
+  "mean_absolute_probability_change": 0.13261531349208205,
+  "max_absolute_probability_change": 0.5291508157973799,
+  "changed_predictions_count": 2702,
+  "changed_predictions_share": 0.2232873316254855,
+  "mean_original_probability": 0.42906235267038306,
+  "mean_changed_probability": 0.3933726172465493,
+  "original_f1": 0.6327997154037709,
+  "changed_f1": 0.5863123089400462,
+  "original_roc_auc": 0.6987897255125133,
+  "changed_roc_auc": 0.5439258897559603
+}
